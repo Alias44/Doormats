@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-    <Alias_DoorMatSmall.label>흙털개</Alias_DoorMatSmall.label>
-    <Alias_DoorMatSmall.description>발의 먼지를 털 수 있는 작은 매트입니다.</Alias_DoorMatSmall.description>
+    <Alias_DoormatSmall.label>흙털개</Alias_DoormatSmall.label>
+    <Alias_DoormatSmall.description>발의 먼지를 털 수 있는 작은 매트입니다.</Alias_DoormatSmall.description>
 
-    <Alias_DoorMatLarge.label>커다란 흙털개</Alias_DoorMatLarge.label>
-    <Alias_DoorMatLarge.description>발의 먼지를 털 수 있는 매트입니다.</Alias_DoorMatLarge.description>
+    <Alias_DoormatLarge.label>커다란 흙털개</Alias_DoormatLarge.label>
+    <Alias_DoormatLarge.description>발의 먼지를 털 수 있는 매트입니다.</Alias_DoormatLarge.description>
 
 </LanguageData>

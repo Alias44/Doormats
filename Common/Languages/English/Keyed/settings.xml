@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
-	<SyrDoorMatsSettingsCategory>Doormats</SyrDoorMatsSettingsCategory>
+	<SyrDoormatsSettingsCategory>Doormats</SyrDoormatsSettingsCategory>
 	
 	<!-- Slowdown -->
-	<SyrDoorMatsSlowdown>Slowdown strength (default: 40)</SyrDoorMatsSlowdown>
-	<SyrDoorMatsSlowdownTooltip>Simulates a person (or animal) cleaning their feet by slowing them on doormats, does not affect pathfinding</SyrDoorMatsSlowdownTooltip>
+	<SyrDoormatsSlowdown>Slowdown strength (default: 40)</SyrDoormatsSlowdown>
+	<SyrDoormatsSlowdownTooltip>Simulates a person (or animal) cleaning their feet by slowing them on doormats, does not affect pathfinding</SyrDoormatsSlowdownTooltip>
 	
-    <SyrDoorMatsSlowdownIfDirty>Slowdown only when dirty</SyrDoorMatsSlowdownIfDirty>
-    <SyrDoorMatsSlowdownIfDirtyTip>Slowdown will only be applied when a person (or animal) is carrying filth</SyrDoorMatsSlowdownIfDirtyTip>
+    <SyrDoormatsSlowdownIfDirty>Slowdown only when dirty</SyrDoormatsSlowdownIfDirty>
+    <SyrDoormatsSlowdownIfDirtyTip>Slowdown will only be applied when a person (or animal) is carrying filth</SyrDoormatsSlowdownIfDirtyTip>
     
 	<!-- Animals -->
-	<SyrDoorMatsAnimalsAllow>Allow animals to use doormats</SyrDoorMatsAnimalsAllow>
-	<SyrDoorMatsAnimalsAllowTip>Note: this may have significant performance impacts</SyrDoorMatsAnimalsAllowTip>
-	<SyrDoorMatsAnimalsMinIntelligence>Minimum trainability</SyrDoorMatsAnimalsMinIntelligence>
-	<SyrDoorMatsAnimalsIntelligenceToolTip>Allows animals with this trainability level or greater to use doormats.</SyrDoorMatsAnimalsIntelligenceToolTip>
-	<SyrDoorMatsAnimalsAll> (All Animals)</SyrDoorMatsAnimalsAll>
+	<SyrDoormatsAnimalsAllow>Allow animals to use doormats</SyrDoormatsAnimalsAllow>
+	<SyrDoormatsAnimalsAllowTip>Note: this may have significant performance impacts</SyrDoormatsAnimalsAllowTip>
+	<SyrDoormatsAnimalsMinIntelligence>Minimum trainability</SyrDoormatsAnimalsMinIntelligence>
+	<SyrDoormatsAnimalsIntelligenceToolTip>Allows animals with this trainability level or greater to use doormats.</SyrDoormatsAnimalsIntelligenceToolTip>
+	<SyrDoormatsAnimalsAll> (All Animals)</SyrDoormatsAnimalsAll>
 	
 </LanguageData>

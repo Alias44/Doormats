@@ -1,7 +1,7 @@
 ﻿using Verse;
 
 namespace SyrDoormats;
-public static class DoorMatUtility
+public static class DoormatUtility
 {
 	/// <summary>
 	/// preforms null checking and compares the intelligenceOrder of two TrainabilityDefs

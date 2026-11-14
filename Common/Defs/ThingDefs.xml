@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
 	<!-- Abstracts -->
-	<ThingDef Abstract="True" ParentName="BuildingBase" Name="DoorMatBase">
+	<ThingDef Abstract="True" ParentName="BuildingBase" Name="DoormatBase">
 		<thingClass>SyrDoormats.Building_Doormat</thingClass>
 		<description>A doormat to clean your feet.</description>
 		<thingCategories>
@@ -16,7 +16,7 @@
 		<comps>
 		</comps>
 		<graphicData>
-			<texPath>Things/Building/DoorMat</texPath>
+			<texPath>Things/Building/Doormat</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>
@@ -44,11 +44,11 @@
 	</ThingDef>
 	<!-- End Abstracts -->
 	
-	<ThingDef ParentName="DoorMatBase">
-		<defName>Alias_DoorMatSmall</defName>
+	<ThingDef ParentName="DoormatBase">
+		<defName>Alias_DoormatSmall</defName>
 		<label>small doormat</label>
 		<graphicData>
-			<texPath>Things/Building/DoorMat</texPath>
+			<texPath>Things/Building/Doormat</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>
@@ -65,11 +65,11 @@
 		<costStuffCount>20</costStuffCount>
 	</ThingDef>
 	
-	<ThingDef ParentName="DoorMatBase">
-		<defName>Alias_DoorMatMedium</defName>
+	<ThingDef ParentName="DoormatBase">
+		<defName>Alias_DoormatMedium</defName>
 		<label>medium doormat</label>
 		<graphicData>
-			<texPath>Things/Building/DoorMatMedium</texPath>
+			<texPath>Things/Building/DoormatMedium</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(2,1)</drawSize>
 		</graphicData>
@@ -88,11 +88,11 @@
 		<costStuffCount>40</costStuffCount>
 	</ThingDef>
 	
-	<ThingDef ParentName="DoorMatBase">
-		<defName>Alias_DoorMatLarge</defName>
+	<ThingDef ParentName="DoormatBase">
+		<defName>Alias_DoormatLarge</defName>
 		<label>large doormat</label>
 		<graphicData>
-			<texPath>Things/Building/DoorMatBig</texPath>
+			<texPath>Things/Building/DoormatBig</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(3,1)</drawSize>
 		</graphicData>
@@ -111,11 +111,11 @@
 		<costStuffCount>60</costStuffCount>
 	</ThingDef>
 	
-	<ThingDef ParentName="DoorMatBase">
-		<defName>Alias_DoorMatLinked</defName>
+	<ThingDef ParentName="DoormatBase">
+		<defName>Alias_DoormatLinked</defName>
 		<label>linked doormat</label>
 		<graphicData>
-			<texPath>Things/Building/Linked/doormatLinked</texPath>
+			<texPath>Things/Building/Linked/DoormatLinked</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<linkType>CornerFiller</linkType>
 			<linkFlags>
@@ -135,10 +135,10 @@
 		<building>
 			<isInert>true</isInert>
 			<blueprintGraphicData>
-				<texPath>Things/Building/Linked/doormatLinked</texPath>
+				<texPath>Things/Building/Linked/DoormatLinked</texPath>
 			</blueprintGraphicData>
 		</building>
-		<uiIconPath>Things/Building/doormatLinkedIcon</uiIconPath>
+		<uiIconPath>Things/Building/DoormatLinkedIcon</uiIconPath>
 		<drawStyleCategory>Walls</drawStyleCategory>
 		<rotatable>false</rotatable>
 		<stuffCategories>

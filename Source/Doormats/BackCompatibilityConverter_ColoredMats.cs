@@ -75,10 +75,10 @@ public class BackCompatibilityConverter_ColoredMats : BackCompatibilityConverter
 		ColorDef[] colors = [ColorDefOf.Structure_Red, ColorDefOf.Structure_Orange, ColorDefOf.Structure_Green, ColorDefOf.Structure_Teal, ColorDefOf.Structure_Blue];
 		Dictionary<string, ThingDef> conversionBase = new()
 		{
-			{"DoorMat", DoorMatDefOf.Alias_DoorMatSmall},
-			{"DoorMatMedium", DoorMatDefOf.Alias_DoorMatMedium},
-			{"DoorMatBig", DoorMatDefOf.Alias_DoorMatLarge},
-			{"DoorMatLinked", DoorMatDefOf.Alias_DoorMatLinked}
+			{"Doormat", DoormatDefOf.Alias_DoormatSmall},
+			{"DoormatMedium", DoormatDefOf.Alias_DoormatMedium},
+			{"DoormatBig", DoormatDefOf.Alias_DoormatLarge},
+			{"DoormatLinked", DoormatDefOf.Alias_DoormatLinked}
 		};
 
 		defReplacements = conversionBase

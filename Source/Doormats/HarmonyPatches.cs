@@ -18,5 +18,6 @@ public static class HarmonyPatches
 			AccessTools.StaticFieldRefAccess<List<BackCompatibilityConverter>>(typeof(BackCompatibility), "conversionChain");
 
 		compatibilityConverters.Add(new BackCompatibilityConverter_ColoredMats());
+		compatibilityConverters.Add(new BackCompatibilityConverter_Name());
 	}
 }

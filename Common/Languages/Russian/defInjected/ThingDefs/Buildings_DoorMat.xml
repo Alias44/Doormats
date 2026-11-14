@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-	<Alias_DoorMatSmall.label>Половик</Alias_DoorMatSmall.label>
-	<Alias_DoorMatSmall.description>Очищает ноги от грязи.</Alias_DoorMatSmall.description>
+	<Alias_DoormatSmall.label>Половик</Alias_DoormatSmall.label>
+	<Alias_DoormatSmall.description>Очищает ноги от грязи.</Alias_DoormatSmall.description>
 
-	<Alias_DoorMatLarge.label>Большой половик</Alias_DoorMatLarge.label>
-	<Alias_DoorMatLarge.description>Очищает ноги от грязи.</Alias_DoorMatLarge.description>
+	<Alias_DoormatLarge.label>Большой половик</Alias_DoormatLarge.label>
+	<Alias_DoormatLarge.description>Очищает ноги от грязи.</Alias_DoormatLarge.description>
 </LanguageData>

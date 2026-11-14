@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?><LanguageData>
 
-	<Alias_DoorMatSmall.label>Fußabtreter</Alias_DoorMatSmall.label>
-	<Alias_DoorMatSmall.description>Ein Fußabtreter, damit deine Kolonie sauber bleibt.</Alias_DoorMatSmall.description>
+	<Alias_DoormatSmall.label>Fußabtreter</Alias_DoormatSmall.label>
+	<Alias_DoormatSmall.description>Ein Fußabtreter, damit deine Kolonie sauber bleibt.</Alias_DoormatSmall.description>
 
-	<Alias_DoorMatLarge.label>Großer Fußabtreter</Alias_DoorMatLarge.label>
-	<Alias_DoorMatLarge.description>Ein Fußabtreter, damit deine Kolonie sauber bleibt.</Alias_DoorMatLarge.description>
+	<Alias_DoormatLarge.label>Großer Fußabtreter</Alias_DoormatLarge.label>
+	<Alias_DoormatLarge.description>Ein Fußabtreter, damit deine Kolonie sauber bleibt.</Alias_DoormatLarge.description>
 
 </LanguageData>

@@ -4,16 +4,16 @@ using Verse;
 
 namespace SyrDoormats;
 
-public class DoorMatsCore : Mod
+public class DoormatsCore : Mod
 {
-	public static DoorMatsSettings settings = null!;
+	public static DoormatsSettings settings = null!;
 
-	public DoorMatsCore(ModContentPack content) : base(content)
+	public DoormatsCore(ModContentPack content) : base(content)
 	{
-		settings = GetSettings<DoorMatsSettings>();
+		settings = GetSettings<DoormatsSettings>();
 	}
 
-	public override string SettingsCategory() => "SyrDoorMatsSettingsCategory".Translate();
+	public override string SettingsCategory() => "SyrDoormatsSettingsCategory".Translate();
 
 	public override void DoSettingsWindowContents(Rect inRect)
 	{
@@ -21,20 +21,20 @@ public class DoorMatsCore : Mod
 		{
 			Listing_Standard listing = new();
 			listing.Begin(inRect);
-			listing.Label("SyrDoorMatsSlowdown".Translate() + ": " + DoorMatsSettings.slowdown, -1, tooltip: "SyrDoorMatsSlowdownTooltip".Translate());
+			listing.Label("SyrDoormatsSlowdown".Translate() + ": " + DoormatsSettings.slowdown, -1, tooltip: "SyrDoormatsSlowdownTooltip".Translate());
 			listing.Gap(6f);
-			DoorMatsSettings.slowdown = (ushort)listing.Slider(GenMath.RoundTo(DoorMatsSettings.slowdown, 5), 0, 100);
+			DoormatsSettings.slowdown = (ushort)listing.Slider(GenMath.RoundTo(DoormatsSettings.slowdown, 5), 0, 100);
 
 			listing.Gap();
-			listing.CheckboxLabeled("SyrDoorMatsSlowdownIfDirty".Translate(), ref DoorMatsSettings.slowdownIfDirty, "SyrDoorMatsSlowdownIfDirtyTip".Translate());
+			listing.CheckboxLabeled("SyrDoormatsSlowdownIfDirty".Translate(), ref DoormatsSettings.slowdownIfDirty, "SyrDoormatsSlowdownIfDirtyTip".Translate());
 			
 			listing.Gap();
-			listing.CheckboxLabeled("SyrDoorMatsAnimalsAllow".Translate(), ref DoorMatsSettings.allowAnimals, "SyrDoorMatsAnimalsAllowTip".Translate());
+			listing.CheckboxLabeled("SyrDoormatsAnimalsAllow".Translate(), ref DoormatsSettings.allowAnimals, "SyrDoormatsAnimalsAllowTip".Translate());
 
 			// Animals
-			if (DoorMatsSettings.allowAnimals && listing.ButtonTextLabeled("SyrDoorMatsAnimalsMinIntelligence".Translate(), DoorMatsSettings.RequiredIntelligenceDisplay(), tooltip: "SyrDoorMatsAnimalsIntelligenceToolTip".Translate()))
+			if (DoormatsSettings.allowAnimals && listing.ButtonTextLabeled("SyrDoormatsAnimalsMinIntelligence".Translate(), DoormatsSettings.RequiredIntelligenceDisplay(), tooltip: "SyrDoormatsAnimalsIntelligenceToolTip".Translate()))
 			{
-				List<FloatMenuOption> options = [new FloatMenuOption("Disabled".Translate(), () => DoorMatsSettings.RequiredIntelligence = null)];
+				List<FloatMenuOption> options = [new FloatMenuOption("Disabled".Translate(), () => DoormatsSettings.RequiredIntelligence = null)];
 
 				foreach (var def in DefDatabase<TrainabilityDef>.AllDefs.OrderBy(def => def.intelligenceOrder).Reverse())
 				{
@@ -42,10 +42,10 @@ public class DoorMatsCore : Mod
 
 					if(def.Equals(TrainabilityDefOf.None))
 					{
-						label += "SyrDoorMatsAnimalsAll".Translate();
+						label += "SyrDoormatsAnimalsAll".Translate();
 					}
 
-					options.Add(new FloatMenuOption(label, () => DoorMatsSettings.RequiredIntelligence = def));
+					options.Add(new FloatMenuOption(label, () => DoormatsSettings.RequiredIntelligence = def));
 				}
 
 				Find.WindowStack.Add(new FloatMenu(options));
@@ -54,7 +54,7 @@ public class DoorMatsCore : Mod
 			listing.Gap(24f);
 			if (listing.ButtonText("RestoreToDefaultSettings".Translate(), "RestoreToDefaultSettingsLabel".Translate()))
 			{
-				DoorMatsSettings.ResetToDefault();
+				DoormatsSettings.ResetToDefault();
 			}
 
 			listing.End();
@@ -68,7 +68,7 @@ public class DoorMatsCore : Mod
 	}
 }
 
-public class DoorMatsSettings : ModSettings
+public class DoormatsSettings : ModSettings
 {
 	public static ushort slowdown = 40;
 	public static bool allowAnimals = false;
@@ -97,7 +97,7 @@ public class DoorMatsSettings : ModSettings
 	public override void ExposeData()
 	{
 		base.ExposeData();
-		Scribe_Values.Look<ushort>(ref slowdown, "SyrDoorMatsSlowdown", 40, true);
+		Scribe_Values.Look<ushort>(ref slowdown, "SyrDoormatsSlowdown", 40, true);
 		Scribe_Values.Look(ref defString, "requiredIntelligence");
 
 		if(Scribe.mode == LoadSaveMode.LoadingVars)

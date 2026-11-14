@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-	<Alias_DoorMatSmall.label>防尘垫</Alias_DoorMatSmall.label>
-	<Alias_DoorMatSmall.description>一个清理脚底灰尘的防尘垫。</Alias_DoorMatSmall.description>
+	<Alias_DoormatSmall.label>防尘垫</Alias_DoormatSmall.label>
+	<Alias_DoormatSmall.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatSmall.description>
 	
-	<Alias_DoorMatLarge.label>大防尘垫</Alias_DoorMatLarge.label>
-	<Alias_DoorMatLarge.description>一个清理脚底灰尘的防尘垫。</Alias_DoorMatLarge.description>
+	<Alias_DoormatLarge.label>大防尘垫</Alias_DoormatLarge.label>
+	<Alias_DoormatLarge.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatLarge.description>
 </LanguageData>

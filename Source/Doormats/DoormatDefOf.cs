@@ -6,10 +6,10 @@ using Verse;
 namespace SyrDoormats;
 
 [DefOf]
-public static class DoorMatDefOf
+public static class DoormatDefOf
 {
-	public static ThingDef Alias_DoorMatSmall;
-	public static ThingDef Alias_DoorMatMedium;
-	public static ThingDef Alias_DoorMatLarge;
-	public static ThingDef Alias_DoorMatLinked;
+	public static ThingDef Alias_DoormatSmall;
+	public static ThingDef Alias_DoormatMedium;
+	public static ThingDef Alias_DoormatLarge;
+	public static ThingDef Alias_DoormatLinked;
 }

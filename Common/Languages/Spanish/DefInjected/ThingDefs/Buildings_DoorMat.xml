@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<Alias_DoorMatSmall.label>felpudo</Alias_DoorMatSmall.label>
-	<Alias_DoorMatSmall.description>Un felpudo para limpiar sus pies.</Alias_DoorMatSmall.description>
+	<Alias_DoormatSmall.label>felpudo</Alias_DoormatSmall.label>
+	<Alias_DoormatSmall.description>Un felpudo para limpiar sus pies.</Alias_DoormatSmall.description>
 	
-	<Alias_DoorMatLarge.label>gran felpudo</Alias_DoorMatLarge.label>
-	<Alias_DoorMatLarge.description>Un felpudo para limpiar sus pies.</Alias_DoorMatLarge.description>
+	<Alias_DoormatLarge.label>gran felpudo</Alias_DoormatLarge.label>
+	<Alias_DoormatLarge.description>Un felpudo para limpiar sus pies.</Alias_DoormatLarge.description>
 </LanguageData>

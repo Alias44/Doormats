@@ -20,9 +20,9 @@ public class Building_Doormat : Building, IPathFindCostProvider
 	{
 
 #if RELEASE_1_5
-	return DoorMatsSettings.allowAnimals && pawn.RaceProps.Animal && pawn.Faction.IsPlayerSafe() && CompareTrainabilityDef(pawn.RaceProps?.trainability, DoorMatsSettings.RequiredIntelligence);
+	return DoormatsSettings.allowAnimals && pawn.RaceProps.Animal && pawn.Faction.IsPlayerSafe() && CompareTrainabilityDef(pawn.RaceProps?.trainability, DoormatsSettings.RequiredIntelligence);
 #else
-		return DoorMatsSettings.allowAnimals && pawn.IsAnimal && pawn.Faction.IsPlayerSafe() && DoorMatUtility.CompareTrainabilityDef(TrainableUtility.GetTrainability(pawn), DoorMatsSettings.RequiredIntelligence);
+		return DoormatsSettings.allowAnimals && pawn.IsAnimal && pawn.Faction.IsPlayerSafe() && DoormatUtility.CompareTrainabilityDef(TrainableUtility.GetTrainability(pawn), DoormatsSettings.RequiredIntelligence);
 #endif
 	}
 	
@@ -40,7 +40,7 @@ public class Building_Doormat : Building, IPathFindCostProvider
 		if (pawn.AnimalOrWildMan() && !AnimalCanUseDoormat(pawn)) return false;
 		
 		// Skip if setting is enabled and they don't have any dirt
-		if (DoorMatsSettings.slowdownIfDirty && pawn.filth.CarriedFilthListForReading.NullOrEmpty()) return false;
+		if (DoormatsSettings.slowdownIfDirty && pawn.filth.CarriedFilthListForReading.NullOrEmpty()) return false;
 		
 		// Reject drafted or substantially bleeding
 		if (pawn.Drafted || pawn.health.hediffSet.BleedRateTotal > 0.01) return false;
@@ -101,7 +101,7 @@ public class Building_Doormat : Building, IPathFindCostProvider
 	{
 		if (PawnCanUseDoormat(p))
 		{
-			return DoorMatsSettings.slowdown;
+			return DoormatsSettings.slowdown;
 		}
 
 		return base.PathWalkCostFor(p);
