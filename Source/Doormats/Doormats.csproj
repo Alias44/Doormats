@@ -21,7 +21,7 @@
 
     <ItemGroup>
       <PackageReference Include="Krafs.Rimworld.Ref" Version="$(GameVer).*-*" />
-      <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.4" />
+      <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.5" />
     </ItemGroup>
 
 </Project>
