@@ -41,6 +41,11 @@
 		<tradeTags>
 			<li>Furniture</li>
 		</tradeTags>
+        <comps>
+            <li>
+                <compClass>SyrDoormats.CompFilthDropper</compClass>
+            </li>
+        </comps>
 	</ThingDef>
 	<!-- End Abstracts -->
 	
