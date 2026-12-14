@@ -57,7 +57,7 @@ public class CompFilthDropper : CompPseudoTrap
 		// In case terrain (like packed dirt) will not accept filth or the cell has reached max filth thickness, clear the list anyway  
 		if (!carriedFilth.NullOrEmpty())
 		{
-			carriedFilthList.SetValue(pawn.filth, new List<Filth>());
+			carriedFilth.Clear();
 		}
 	}
 }

@@ -1,6 +1,6 @@
 ﻿using RimWorld;
 
-// These can be null if accessed before the game assigns them, but realistically that's pretty much just during early mod initalization. 
+// These can be null if accessed before the game assigns them, but realistically that's pretty much just during early mod initialization. 
 #pragma warning disable CS8618
 namespace SyrDoormats;
 
