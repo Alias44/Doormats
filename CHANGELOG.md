@@ -1,10 +1,13 @@
+# v1.3.1
+- Added Clean Gate: a powered door that clears filth when entities pass though it
+- Added compatibility code attempt relocating any under-door doormats on load. This should prevent minified doormats from previous code change from wedging doors open unexpectedly.  
+- Bugfix: doormat comp now applies for all cells in the occupied rect
+
 # v1.3.0
 - 1.7 update
-- Converted patches on the games movement code to properties of the object itself
+- Converted patches on the games movement code to properties of the object itself. This has the side effect of preventing doormats from being installed under doors (and other furniture), any existing under-door mats will be minified on load. 
 - Added mod setting to only apply slowdown when a pawn has filth to drop
 - Changed filth logic to drop all filth stacks instead of just one piece of one stack
-
-
 
 # v1.2.2
 - Bugfix: Wrong xpath for legacy patching
