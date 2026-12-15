@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<!-- Abstracts -->
+	<ThingDef Abstract="True" ParentName="BuildingBase" Name="DoorMatBase">
+		<thingClass>SyrDoorMats.Building_DoorMat</thingClass>
+		<description>A doormat to clean your feet.</description>
+		<thingCategories>
+			<li>BuildingsFurniture</li>
+		</thingCategories>
+		<building>
+			<ai_chillDestination>false</ai_chillDestination>
+			<canPlaceOverImpassablePlant>false</canPlaceOverImpassablePlant>
+			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
+		</building>
+		<comps>
+		</comps>
+		<graphicData>
+			<texPath>Things/Building/DoorMat</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<Flammability>1.0</Flammability>
+			<MarketValue>5</MarketValue>
+			<MaxHitPoints>50</MaxHitPoints>
+			<WorkToBuild>120</WorkToBuild>
+			<Mass>1</Mass>
+		</statBases>
+		<altitudeLayer>FloorEmplacement</altitudeLayer>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designationCategory>Misc</designationCategory>
+		<drawGUIOverlay>True</drawGUIOverlay>
+		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<passability>Standable</passability>
+		<pathCost>0</pathCost>
+		<repairEffect>Repair</repairEffect>
+		<rotatable>true</rotatable>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<tickerType>Never</tickerType>
+		<tradeTags>
+			<li>Furniture</li>
+		</tradeTags>
+	</ThingDef>
+	<!-- End Abstracts -->
+	
+	<ThingDef ParentName="DoorMatBase">
+		<defName>Alias_DoorMatSmall</defName>
+		<label>small doormat</label>
+		<graphicData>
+			<texPath>Things/Building/Doormat</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<Beauty>1</Beauty>
+			<MarketValue>5</MarketValue>
+			<MaxHitPoints>50</MaxHitPoints>
+			<WorkToBuild>120</WorkToBuild>
+			<Mass>1</Mass>
+		</statBases>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>20</costStuffCount>
+	</ThingDef>
+	
+	<ThingDef ParentName="DoorMatBase">
+		<defName>Alias_DoorMatMedium</defName>
+		<label>medium doormat</label>
+		<graphicData>
+			<texPath>Things/Building/DoormatMedium</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2,1)</drawSize>
+		</graphicData>
+		<statBases>
+			<Beauty>2</Beauty>
+			<MarketValue>8</MarketValue>
+			<MaxHitPoints>80</MaxHitPoints>
+			<WorkToBuild>240</WorkToBuild>
+			<Mass>2</Mass>
+		</statBases>
+		<size>(2,1)</size>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>40</costStuffCount>
+	</ThingDef>
+	
+	<ThingDef ParentName="DoorMatBase">
+		<defName>Alias_DoorMatLarge</defName>
+		<label>large doormat</label>
+		<graphicData>
+			<texPath>Things/Building/DoormatBig</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(3,1)</drawSize>
+		</graphicData>
+		<statBases>
+			<Beauty>3</Beauty>
+			<MarketValue>12</MarketValue>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToBuild>360</WorkToBuild>
+			<Mass>3</Mass>
+		</statBases>
+		<size>(3,1)</size>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>60</costStuffCount>
+	</ThingDef>
+	
+	<ThingDef ParentName="DoorMatBase">
+		<defName>Alias_DoorMatLinked</defName>
+		<label>linked doormat</label>
+		<graphicData>
+			<texPath>Things/Building/Linked/DoormatLinked</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<linkType>CornerFiller</linkType>
+			<linkFlags>
+				<li>Custom4</li>
+			</linkFlags>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+				<edgeTop>Damage/Edge</edgeTop>
+				<edgeBot>Damage/Edge</edgeBot>
+				<edgeLeft>Damage/Edge</edgeLeft>
+				<edgeRight>Damage/Edge</edgeRight>
+			</damageData>
+		</graphicData>
+		<building>
+			<isInert>true</isInert>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Linked/DoormatLinked</texPath>
+			</blueprintGraphicData>
+		</building>
+		<uiIconPath>Things/Building/DoormatLinkedIcon</uiIconPath>
+		<drawStyleCategory>Walls</drawStyleCategory>
+		<rotatable>false</rotatable>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>20</costStuffCount>
+	</ThingDef>
+</Defs>

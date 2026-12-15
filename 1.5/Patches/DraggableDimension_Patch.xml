@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
+    <!-- self patch to minor change between versions and allow sharing the defs between 1.5 and 1.6--> 
 	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="Alias_DoormatLinked"]/drawStyleCategory</xpath>
+		<xpath>Defs/ThingDef[defName="Alias_DoorMatLinked"]/drawStyleCategory</xpath>
 		<value>
 			<placingDraggableDimensions>2</placingDraggableDimensions>
 		</value>
