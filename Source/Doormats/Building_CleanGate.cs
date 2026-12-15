@@ -7,9 +7,7 @@ namespace SyrDoormats;
 // Building_VacBarrier
 public class Building_CleanGate : Building_SupportedDoor
 {
-	private CompPowerTrader intPowerTrader;
-	private CompPowerTrader PowerTrader => intPowerTrader ?? (intPowerTrader = GetComp<CompPowerTrader>());
-	private bool BarrierOn => PowerTrader.PowerOn;
+	public bool BarrierOn => DoorPowerOn;
 	
 	public override bool FreePassage => true;
 	protected override bool AlwaysOpen => true;

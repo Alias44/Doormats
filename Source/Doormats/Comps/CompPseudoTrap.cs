@@ -7,12 +7,12 @@ namespace SyrDoormats;
 
 public abstract class CompPseudoTrap : ThingComp
 {
-	protected List<Pawn> touchingPawns = [];
+	protected HashSet<Pawn> touchingPawns = [];
 
 	public override void PostExposeData()
 	{
 		Scribe_Collections.Look(ref touchingPawns, "testees", LookMode.Reference);
-		if (Scribe.mode == LoadSaveMode.PostLoadInit && touchingPawns.RemoveAll((Pawn x) => x == null) != 0)
+		if (Scribe.mode == LoadSaveMode.PostLoadInit && touchingPawns.RemoveWhere((Pawn x) => x == null) != 0)
 		{
 			Log.Error("Removed null pawns from touchingPawns.");
 		}
@@ -36,20 +36,19 @@ public abstract class CompPseudoTrap : ThingComp
 		base.CompTick();
 		if(ShouldTick)
 		{
-			List<Thing> thingList = base.parent.Position.GetThingList(parent.Map);
+			var pawnList = base.parent.OccupiedRect()
+				.SelectMany(c => c.GetThingList(parent.Map))
+				.Where(t => t is Pawn pawn && PawnCanUse(pawn) && !touchingPawns.Contains(pawn))
+				.Select(t => (Pawn)t);
 			
-			// ReSharper disable once ForCanBeConvertedToForeach (changes to thingList mid-tick will result in an error if ForEach is used)  
-			for (var i = 0; i < thingList.Count; i++)
+			foreach (var pawn in pawnList)
 			{
-				if (thingList[i] is Pawn pawn && PawnCanUse(pawn) && !touchingPawns.Contains(pawn))
-				{
-					touchingPawns.Add(pawn);
-					OccupiedAction(pawn);
-				}
+				touchingPawns.Add(pawn);
+				OccupiedAction(pawn);
 			}
-
+			
 			// Prevents re-cleaning the same pawn multiple times as they move over the doormat 
-			touchingPawns.RemoveAll(pawn2 => pawn2 == null || !pawn2.Spawned || pawn2.Flying || pawn2.Position != base.parent.Position);
+			touchingPawns.RemoveWhere(pawn2 => pawn2 == null || !pawn2.Spawned || pawn2.Flying || !base.parent.OccupiedRect().Contains(pawn2.Position));
 		}
 	}
 }

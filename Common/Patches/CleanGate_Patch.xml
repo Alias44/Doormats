@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <!-- Add clean gate shortcut to walls --> 
+	<Operation Class="PatchOperationInsert">
+		<xpath>Defs/ThingDef[defName="Wall"]/building/relatedBuildCommands/li[text()="VacBarrier"]</xpath>
+		<value>
+			<li>Alias_CleanGate</li>
+		</value>
+	</Operation>
+</Patch>

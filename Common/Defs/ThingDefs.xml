@@ -1,5 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
+    <ThingDef ParentName="DoorBase">
+        <defName>Alias_CleanGate</defName>
+        <label>clean gate</label>
+        <description>A curtain of compressed air and ultraviolet light that prevent the spread of contaminants while allowing people to freely travel through. A clean gate will do nothing to hold pressure, temperature, or prevent intruders.</description>
+        <thingClass>SyrDoormats.Building_CleanGate</thingClass>
+
+        <graphicData>
+            <texPath>Things/Building/CleanGate/CleanGate_Barrier</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(1.5,1.5)</drawSize>
+            <shaderType>TransparentPostLight</shaderType>
+            <damageData>
+                <enabled>false</enabled>
+            </damageData>
+            <color>(142,142,142)</color>
+        </graphicData>
+        <uiIconPath>Things/Building/CleanGate/CleanGate_MenuIcon_south</uiIconPath>
+        
+        <statBases>
+            <WorkToBuild>2000</WorkToBuild>
+            <Cleanliness>0.9</Cleanliness>
+        </statBases>
+        <rotatable>false</rotatable>
+
+        <costList>
+            <Steel>40</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <costStuffCount>25</costStuffCount>
+        
+        <researchPrerequisites>
+            <li>SterileMaterials</li>
+        </researchPrerequisites>
+        <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+        <blockLight>false</blockLight>
+        <building>
+            <isAirtight>false</isAirtight>
+            <isStuffableAirtight>false</isStuffableAirtight>
+            <isSupportDoor>true</isSupportDoor>
+            <doorTempEqualizeRate>14</doorTempEqualizeRate>
+            
+            <doorTopGraphic>
+                <texPath>Things/Building/CleanGate/CleanGate_Top</texPath>
+                <graphicClass>Graphic_Multi</graphicClass>
+                <drawSize>(1.5,1.5)</drawSize>
+            </doorTopGraphic>
+            <blueprintClass>Blueprint_Door</blueprintClass>
+            <blueprintGraphicData>
+                <texPath>Things/Building/CleanGate/CleanGate_MenuIcon</texPath>
+                <graphicClass>Graphic_Multi</graphicClass>
+                <shaderType>EdgeDetect</shaderType>
+                <drawSize>(1.5,1.5)</drawSize>
+            </blueprintGraphicData>
+        </building>
+
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <comps>
+            <li>
+                <compClass>SyrDoormats.CompFilthDestroyer</compClass>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>50</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+            <li Class="CompProperties_Glower">
+                <glowRadius>2</glowRadius>
+                <glowColor>(127,0,153,0)</glowColor>
+            </li>
+        </comps>
+    </ThingDef>
+    
 	<!-- Abstracts -->
 	<ThingDef Abstract="True" ParentName="BuildingBase" Name="DoormatBase">
 		<thingClass>SyrDoormats.Building_Doormat</thingClass>
