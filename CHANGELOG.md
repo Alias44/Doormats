@@ -1,3 +1,8 @@
+# v1.3.3
+- Bugfix: Texture casing
+- Bugfix: Collection modification error in tick function
+- Update Chinese Simplified translation. Courtesy of [HakuyaNiji](https://github.com/HakuyaNiji) and [O狗^剩O](https://steamcommunity.com/sharedfiles/filedetails/?id=3386505564)
+
 # v1.3.2
 - Bugfix: Prevent legacy game versions from trying to patch for clean gates  
 

@@ -36,15 +36,22 @@ public abstract class CompPseudoTrap : ThingComp
 		base.CompTick();
 		if(ShouldTick)
 		{
-			var pawnList = base.parent.OccupiedRect()
-				.SelectMany(c => c.GetThingList(parent.Map))
-				.Where(t => t is Pawn pawn && PawnCanUse(pawn) && !touchingPawns.Contains(pawn))
-				.Select(t => (Pawn)t);
+			var cells = base.parent.OccupiedRect().ToList();
 			
-			foreach (var pawn in pawnList)
+			List<Thing> thingList = [];
+
+			for (var i =0; i < cells.Count; i++)
 			{
-				touchingPawns.Add(pawn);
-				OccupiedAction(pawn);
+				thingList.AddRange(cells[i].GetThingList(parent.Map));
+			}
+			
+			// ReSharper disable once ForCanBeConvertedToForeach (changes to thingList mid-tick will result in an error if linq/ ForEach is used)  
+			for (var i = 0; i < thingList.Count; i++)
+			{
+				if (thingList[i] is Pawn pawn && PawnCanUse(pawn) && touchingPawns.Add(pawn))
+				{
+					OccupiedAction(pawn);
+				}
 			}
 			
 			// Prevents re-cleaning the same pawn multiple times as they move over the doormat 
