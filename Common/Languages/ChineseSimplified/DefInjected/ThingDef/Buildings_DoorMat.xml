@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-	<Alias_DoormatSmall.label>防尘垫</Alias_DoormatSmall.label>
-	<Alias_DoormatSmall.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatSmall.description>
-	
-	<Alias_DoormatLarge.label>大防尘垫</Alias_DoormatLarge.label>
-	<Alias_DoormatLarge.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatLarge.description>
+  
+  <!-- EN: clean gate -->
+  <Alias_CleanGate.label>洁净门</Alias_CleanGate.label>
+  <!-- EN: A curtain of compressed air and ultraviolet light that prevent the spread of contaminants while allowing people to freely travel through. A clean gate will do nothing to hold pressure, temperature, or prevent intruders. -->
+  <Alias_CleanGate.description>由压缩空气和紫外线构成的一道屏障，可在允许人员自由通行的同时防止灰尘扩散。洁净门无法隔绝真空或保温，也不能阻挡入侵者。</Alias_CleanGate.description>
+  
+  <!-- EN: large doormat -->
+  <Alias_DoormatLarge.label>大防尘垫</Alias_DoormatLarge.label>
+  <!-- EN: A doormat to clean your feet. -->
+  <Alias_DoormatLarge.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatLarge.description>
+  
+  <!-- EN: linked doormat -->
+  <Alias_DoormatLinked.label>防尘垫（形状自定义）</Alias_DoormatLinked.label>
+  <!-- EN: A doormat to clean your feet. -->
+  <Alias_DoormatLinked.description>一个清理脚底灰尘的防尘垫</Alias_DoormatLinked.description>
+  
+  <!-- EN: medium doormat -->
+  <Alias_DoormatMedium.label>中防尘垫</Alias_DoormatMedium.label>
+  <!-- EN: A doormat to clean your feet. -->
+  <Alias_DoormatMedium.description>一个清理脚底灰尘的防尘垫</Alias_DoormatMedium.description>
+  
+  <!-- EN: small doormat -->
+  <Alias_DoormatSmall.label>小防尘垫</Alias_DoormatSmall.label>
+  <!-- EN: A doormat to clean your feet. -->
+  <Alias_DoormatSmall.description>一个清理脚底灰尘的防尘垫。</Alias_DoormatSmall.description>
+  
 </LanguageData>

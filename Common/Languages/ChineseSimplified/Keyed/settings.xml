@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+	<!-- EN: Doormats -->
+  <SyrDoormatsSettingsCategory>防尘垫</SyrDoormatsSettingsCategory>
+	
+	<!-- Slowdown -->
+	<!-- EN: Slowdown strength (default: 40) -->
+  <SyrDoormatsSlowdown>减速强度(默认值：40)</SyrDoormatsSlowdown>
+	<!-- EN: Simulates a person (or animal) cleaning their feet by slowing them on doormats, does not affect pathfinding -->
+  <SyrDoormatsSlowdownTooltip>通过让殖民者（或动物）在通过防尘垫时减速来模拟清洁脚底，不会影响寻路计算。</SyrDoormatsSlowdownTooltip>
+	
+    <!-- EN: Slowdown only when dirty -->
+  <SyrDoormatsSlowdownIfDirty>仅肮脏时减速</SyrDoormatsSlowdownIfDirty>
+    <!-- EN: Slowdown will only be applied when a person (or animal) is carrying filth -->
+  <SyrDoormatsSlowdownIfDirtyTip>减速效果只会在殖民者（或动物）携带灰尘时生效。</SyrDoormatsSlowdownIfDirtyTip>
+    
+	<!-- Animals -->
+	<!-- EN: Allow animals to use doormats -->
+  <SyrDoormatsAnimalsAllow>允许动物使用防尘垫</SyrDoormatsAnimalsAllow>
+	<!-- EN: Note: this may have significant performance impacts -->
+  <SyrDoormatsAnimalsAllowTip>注意：这可能会对性能造成显著影响。</SyrDoormatsAnimalsAllowTip>
+	<!-- EN: Minimum trainability -->
+  <SyrDoormatsAnimalsMinIntelligence>最小训练度</SyrDoormatsAnimalsMinIntelligence>
+	<!-- EN: Allows animals with this trainability level or greater to use doormats. -->
+  <SyrDoormatsAnimalsIntelligenceToolTip>仅允许训练度大于等于此设置的动物使用防尘垫。</SyrDoormatsAnimalsIntelligenceToolTip>
+	<!-- EN:  (All Animals) -->
+  <SyrDoormatsAnimalsAll>（所有动物）</SyrDoormatsAnimalsAll>
+	
+</LanguageData>
