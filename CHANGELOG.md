@@ -1,3 +1,6 @@
+# v1.3.2
+- Bugfix: Prevent legacy game versions from trying to patch for clean gates  
+
 # v1.3.1
 - Added Clean Gate: a powered door that clears filth when entities pass though it
 - Added compatibility code attempt relocating any under-door doormats on load. This should prevent minified doormats from previous code change from wedging doors open unexpectedly.  
