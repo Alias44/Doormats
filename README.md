@@ -3,6 +3,8 @@ Syrchalis has stepped away from the RimWorld modding scene, as such I am adoptin
 
 Doormats - with a twist
 
+Note: this is version of the mode is considered deprecated and will not be updated further. It is uploaded to the workshop for the sake of compatibility and continuity, users are encouraged to unsubscribe from this mod and subscribe to the [new version](https://steamcommunity.com/sharedfiles/filedetails/?id=3857394871).
+
 ## Main Feature
 Adds leather and cloth doormats to prevent colonists from carrying filth into buildings. They are powerful at keeping filth in check but will will slow friendly, respectable folks down as they clean their feet while walking over them and as such will need to be cleaned regularly 
 

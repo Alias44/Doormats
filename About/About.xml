@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>Doormats</name>
+	<name>Doormats (deprecated)</name>
 	<authors>
 		<li>Alias</li>
 		<li>SirHumphreyAppleby</li>
@@ -8,12 +8,13 @@
 		<li>Latta</li>
 	</authors>
 	<packageId>Alias.Doormats</packageId>
-	<modVersion IgnoreIfNoMatchingField="True">1.2.2</modVersion>
+	<modVersion IgnoreIfNoMatchingField="True">1.2.3.FINAL</modVersion>
 	<url>https://github.com/Alias44/DoorMats</url>
 	
 	<supportedVersions>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	
 	<modDependencies>
@@ -28,5 +29,8 @@
 	<description>Alternative version of the doormat mod. The original version works by making pawns drop a single filth stack regularly if they are on a doormat. This version makes them drop a single stack too, but clears any other filth they might still have on them, so no matter how much filth they have on them it will be condensed into a single stack.
 
 The result is that the doormats are far more powerful in keeping your base clean. Note that this is not necessarily balanced.
+
+Note: this is version of the mode is considered deprecated and will not be updated further. It is uploaded to the workshop for the sake of compatibility and continuity, users are encouraged to unsubscribe from this mod and subscribe to the new version linked on the workshop page.
+
 	</description>
 </ModMetaData>

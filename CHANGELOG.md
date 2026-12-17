@@ -1,3 +1,8 @@
+# v1.2.3.FINAL
+- None. 1.7 code has been directed to the 1.6 assembly.
+
+note: This is version of the mode is considered deprecated and will not be updated further. It is uploaded to the workshop for the sake of compatibility and continuity, users are encouraged to unsubscribe from this mod and subscribe to the [new version](https://steamcommunity.com/sharedfiles/filedetails/?id=3857394871).
+
 # v1.2.2
 - Bugfix: Wrong xpath for legacy patching
 
